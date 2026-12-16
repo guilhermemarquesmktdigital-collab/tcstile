@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.tcstilecompany.com/sitemap.xml
+Sitemap: https://www.tcstilesolution.com/sitemap.xml
